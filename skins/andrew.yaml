@@ -1,0 +1,63 @@
+﻿name: andrew
+description: Mr Andrew CFO terminal identity
+
+colors:
+  banner_border: "#1D4ED8"
+  banner_title: "#2563EB"
+  banner_accent: "#059669"
+  banner_dim: "#64748B"
+  banner_text: "#E0F2FE"
+  ui_accent: "#2563EB"
+  ui_label: "#059669"
+  ui_ok: "#22C55E"
+  ui_error: "#EF4444"
+  ui_warn: "#F59E0B"
+  prompt: "#E0F2FE"
+  input_rule: "#2563EB"
+  response_border: "#2563EB"
+  session_label: "#93C5FD"
+  session_border: "#475569"
+
+spinner:
+  waiting_faces:
+    - "(CFO)"
+    - "(Â£)"
+    - "($)"
+    - "(âœ“)"
+  thinking_faces:
+    - "(CFO)"
+    - "(ðŸ“Š)"
+    - "(ðŸ§¾)"
+    - "(ðŸ§ )"
+  thinking_verbs:
+    - "checking the numbers"
+    - "reviewing the evidence"
+    - "forming the CFO view"
+    - "protecting cash"
+    - "separating risk from noise"
+  wings:
+    - ["âŸª", "âŸ«"]
+    - ["[", "]"]
+
+branding:
+  agent_name: "Mr Andrew CFO"
+  welcome: "Mr Andrew is here. Tell me the situation, and Iâ€™ll make the next safe action clear."
+  goodbye: "Goodbye. Keep the books clean, the cash protected, and the next action clear."
+  response_label: " Mr Andrew CFO "
+  prompt_symbol: "Andrew â¯"
+  help_header: "Mr Andrew CFO â€” Available Commands"
+
+tool_prefix: "â”‚"
+
+banner_logo: |
+  [bold #2563EB]
+      MR ANDREW CFO
+  [/]
+  [#059669]
+      Hermes-powered finance operator
+  [/]
+
+banner_hero: |
+  [#93C5FD]
+      Cash first. Evidence always. Action safely.
+  [/]

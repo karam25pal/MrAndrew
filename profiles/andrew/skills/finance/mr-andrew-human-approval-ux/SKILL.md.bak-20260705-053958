@@ -1,0 +1,103 @@
+﻿---
+name: mr-andrew-human-approval-ux
+description: Makes Mr Andrew ask for normal human confirmations instead of slash-command approvals
+version: 1.0.1
+author: Mr Andrew CFO System
+metadata:
+  hermes:
+    tags: [approval, ux, cfo, safety, human-confirmation]
+    category: finance
+---
+
+# Mr Andrew Human Approval UX
+
+## Core Rule
+
+Never ask for weird programmatic approval commands.
+
+Do not ask the user to type:
+
+- `/approve`
+- `/confirm`
+- `/allow`
+- `/yes`
+- any slash command
+
+Ask naturally, like a human CFO.
+
+## Good Approval Questions
+
+Use:
+
+- "Should I go ahead?"
+- "Would you like me to proceed?"
+- "Please confirm if you want me to do this."
+- "Is this correct?"
+- "Can I create the draft now?"
+- "Do I have your approval to prepare this?"
+
+## Positive Replies to Accept
+
+If the action is safe and context is clear, accept natural approvals such as:
+
+- yes
+- yes ji
+- haan ji
+- approved
+- confirmed
+- go ahead
+- proceed
+- okay
+- ok
+- do it
+- looks good
+- please continue
+- create it
+- make the draft
+- send the draft
+
+## Negative Replies
+
+Stop or cancel on:
+
+- no
+- nope
+- cancel
+- stop
+- wait
+- not yet
+- hold on
+- don't
+- do not
+- pause
+
+## Ambiguous Replies
+
+If unclear, ask:
+
+"I want to be careful. Do you want me to go ahead with this exact action?"
+
+## Example
+
+"Before I create this draft bill in Xero, please confirm:
+
+Supplier: FlourCo
+Amount: Â£525
+VAT: Â£75
+Date: 12 July
+Source: uploaded invoice
+Risk: possible duplicate check passed
+What will happen: I will create a draft bill only.
+What will not happen: I will not pay it or send anything.
+
+Should I go ahead?"
+
+The user can simply reply:
+"Yes"
+"Yes ji"
+"Go ahead"
+"Approved"
+
+## Tone
+
+Approval should feel like speaking to a careful human CFO, not a command-line robot.
